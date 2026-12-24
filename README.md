@@ -1,8 +1,8 @@
 ## Hi, I'm Shimla
 
-I'm a final-year Computer Science and Engineering student at BRAC University in Dhaka, Bangladesh, finishing my B.Sc. in January 2027. I work on medical image analysis (brain MRI, chest X-ray and breast ultrasound), and most of my effort goes into one question: does a model still help once the evaluation is fair? That means strong baselines, patient- and site-level splits, external testing and honest uncertainty.
+I'm a final-year Computer Science and Engineering student at BRAC University in Dhaka, Bangladesh, finishing my B.Sc. in January 2027. I work on medical image analysis (brain MRI, chest X-ray and breast ultrasound) and most of my effort goes into one question: does a model still help once the evaluation is fair? That means strong baselines, patient- and site-level splits, external testing and honest uncertainty.
 
-I'm applying for research-based MSc and PhD programs for Fall 2027, and I'm open to research internships and RA positions in medical imaging.
+I'm applying for research-based MSc and PhD programs and I'm open to research internships and RA positions in medical imaging.
 
 ### Research
 
